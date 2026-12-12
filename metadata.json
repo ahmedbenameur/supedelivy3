@@ -1,0 +1,6 @@
+{
+  "name": "3absy Delivery | توصيل الأكل في بئر علي بن خليفة",
+  "description": "تطبيق 3absy Delivery لطلب وتوصيل أشهى المأكولات والوجبات ومشترياتكم حصرياً في معتمدية بئر علي بن خليفة، صفاقس.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
