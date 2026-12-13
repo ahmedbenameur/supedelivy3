@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: "Absy Delivry",
   webDir: "dist",
   server: {
-    url: "https://supedelivy3.onrender.com/customer/login",
+    url: "https://supedelivy3.onrender.com/courier/login",
   },
 };
 
